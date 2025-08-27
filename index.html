@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuraWear - Clothing Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>AuraWear</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#products">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#account">My Account</a> <!-- ✅ Added -->
+    </nav>
+    <div class="cart-icon" id="cart-toggle">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <!-- Cart Section -->
+  <section class="cart hidden" id="cart-section">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p id="cart-total">Total: $0</p>
+  </section>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>D&A Collection</h2>
+    <p>Discover the latest trends in fashion</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products" id="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x300" alt="T-Shirt">
+        <h3>Classic T-Shirt</h3>
+        <p>$25</p>
+        <button class="add-to-cart" data-name="Classic T-Shirt" data-price="25">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x300" alt="Hoodie">
+        <h3>Stylish Hoodie</h3>
+        <p>$45</p>
+        <button class="add-to-cart" data-name="Stylish Hoodie" data-price="45">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x300" alt="Jeans">
+        <h3>Denim Jeans</h3>
+        <p>$60</p>
+        <button class="add-to-cart" data-name="Denim Jeans" data-price="60">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Email:</strong> aurawearbusinesses.com</p>
+    <p><strong>Phone:</strong> +91 7007657125 / +91 7985581858</p>
+    <p><strong>Address:</strong> 80A Satbari Road, Shyam Nagar, Kanpur, Uttar Pradesh, 208011, India</p>
+  </section>
+
+  <!-- My Account Section -->
+  <section class="account" id="account">
+    <h2>My Account</h2>
+
+    <!-- Registration Form -->
+    <div class="account-box">
+      <h3>Register</h3>
+      <form id="registerForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Register</button>
+      </form>
+    </div>
+
+    <!-- Login Form -->
+    <div class="account-box">
+      <h3>Login</h3>
+      <form id="loginForm">
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 AuraWear. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
